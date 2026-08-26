@@ -9,12 +9,12 @@
     "start": "tsc -b && node dist/index.js"
   },
   "dependencies": {
-    "ws": "^8.19.0"
+    "ws": "^8.19.0",
+    "typescript": "~6.0.2",
+    "@types/node": "^24.13.3",
+    "@types/ws": "^8.5.13"
   },
   "devDependencies": {
-    "@types/node": "^24.13.3",
-    "@types/ws": "^8.5.13",
-    "tsx": "^4.19.2",
-    "typescript": "~6.0.2"
+    "tsx": "^4.19.2"
   }
 }
